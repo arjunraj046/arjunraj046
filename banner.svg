@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" role="img" aria-label="Arjun Raj, Full Stack Developer: MERN, TypeScript and AI applications">
+<style>
+.s{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.m{font-family:Consolas,Menlo,'DejaVu Sans Mono',monospace}
+.f{stroke-dasharray:6 8;animation:d 1.6s linear infinite}
+.p{animation:p 2.4s ease-in-out infinite}
+@keyframes d{to{stroke-dashoffset:-28}}
+@keyframes p{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){.f,.p{animation:none}}
+</style>
+<rect width="1200" height="320" rx="18" fill="#0b1720"/>
+<rect x="0" y="60" width="6" height="200" fill="#2dd4bf"/>
+<text x="64" y="92" class="m" font-size="20" fill="#2dd4bf">Kochi, India</text>
+<text x="60" y="164" class="s" font-size="72" font-weight="700" fill="#f1f5f9">Arjun Raj</text>
+<text x="64" y="212" class="s" font-size="29" fill="#cbd5e1">Full Stack Developer</text>
+<text x="64" y="256" class="s" font-size="22" fill="#94a3b8">MERN · TypeScript · RAG applications</text>
+<g fill="none" stroke="#2dd4bf" stroke-width="2">
+<path class="f" d="M770 160H810"/><path class="f" d="M940 145L980 95"/><path class="f" d="M940 175L980 225"/>
+</g>
+<g fill="#132733" stroke="#2f4a59" stroke-width="1.5">
+<rect x="640" y="130" width="130" height="60" rx="10"/><rect x="810" y="130" width="130" height="60" rx="10"/>
+<rect x="980" y="65" width="150" height="60" rx="10"/><rect x="980" y="195" width="150" height="60" rx="10"/>
+</g>
+<g class="m" font-size="18" fill="#e2e8f0" text-anchor="middle">
+<text x="705" y="166">React</text><text x="875" y="166">API</text><text x="1055" y="101">pgvector</text><text x="1055" y="231">LLM</text>
+</g>
+<g fill="#fbbf24"><circle class="p" cx="640" cy="160" r="5"/><circle class="p" cx="1130" cy="95" r="5"/><circle class="p" cx="1130" cy="225" r="5"/></g>
+</svg>
